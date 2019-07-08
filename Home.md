@@ -10,17 +10,17 @@ There are native builds ready to run for Linux and Windows that can be securely 
 
 Checksum      Bytes    File
 
-1005275617 6366985 HammerDB-3.0-Linux-x86-64-Install
+444513361 4762211 HammerDB-3.2-Linux-x86-64-Install
 
-1239728216 4527203 HammerDB-3.0-Linux.tar.gz
+2489893832 6611321 HammerDB-3.2-Linux.tar.gz
 
-1435530774 8668832 HammerDB-3.0-Win-x86-64-Setup.exe 
+2442044390 10095314 HammerDB-3.2-Win-x86-64-Setup.exe 
 
-3658336241 6691683 HammerDB-3.0-Win.zip
+2088458278 8103234 HammerDB-3.2-Win.zip
 
 ## Code
 
-All source code is included with the binary downloads. Source code is identical for Linux and Windows. Code on GitHub is an additional remote to here https://sourceforge.net/p/hammerdb/code/ci/master/tree/. Commits that coincide with binary releases are pushed to the public repository. 
+All source code is included with the binary downloads. Source code is identical for Linux and Windows.
 
 ## Build from Source
 
@@ -32,7 +32,7 @@ Documentation is available here http://www.hammerdb.com/docs/index.html in Docbo
 
 ## Support
 
-Help and Support can be accessed here https://sourceforge.net/p/hammerdb/discussion/
+Help and Support can be accessed through GitHub
 
 ## Share
 
