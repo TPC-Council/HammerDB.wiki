@@ -1,22 +1,12 @@
 # HammerDB
 
-HammerDB http://www.hammerdb.com is a high performance database benchmarking application for Oracle Database, SQL Server, IBM Db2, MySQL/MariaDB, PostgreSQL and Redis. 
+[HammerDB](http://www.hammerdb.com) is a high performance database benchmarking application for Oracle Database, SQL Server, IBM Db2, MySQL/MariaDB, PostgreSQL and Redis with graphical, command line and web service interfaces.
 
 ![hdblin](https://a.fsdn.com/con/app/proj/hammerdb/screenshots/hdblin.png/1)
 
 ## Download
 
-There are native builds ready to run for Linux and Windows that can be securely download here http://www.hammerdb.com/download.html. For both Windows and Linux files are available as a self-extracting installer and tar.gz for Linux and zip for Windows with the following checksums. Review the test matrix for tested operating systems http://www.hammerdb.com/docs/ch01s02.html.
-
-Checksum      Bytes    File
-
-444513361 4762211 HammerDB-3.2-Linux-x86-64-Install
-
-2489893832 6611321 HammerDB-3.2-Linux.tar.gz
-
-2442044390 10095314 HammerDB-3.2-Win-x86-64-Setup.exe 
-
-2088458278 8103234 HammerDB-3.2-Win.zip
+There are native binary builds ready to run for 64-bit Linux and Windows that can be securely downloaded [from GitHub](https://github.com/TPC-Council/HammerDB/releases). For both Windows and Linux files are available as a self-extracting installer and tar.gz for Linux and zip for Windows. Review the [Checksum Verification](http://www.hammerdb.com/docs/ch01s03.html) and [Test Matrix](http://www.hammerdb.com/docs/ch01s02.html) for tested operating systems.
 
 ## Code
 
@@ -28,11 +18,11 @@ The source code on this site does not require compilation however does require a
 
 ## Documentation
 
-Documentation is available here http://www.hammerdb.com/docs/index.html in Docbook format.
+Documentation is available on  the HammerDB website here [here](http://www.hammerdb.com/docs/index.html) in Docbook format.
 
 ## Support
 
-Help and Support can be accessed through GitHub
+Help and Support can be accessed through [GitHub Issues](https://github.com/TPC-Council/HammerDB/issues).
 
 ## Share
 
