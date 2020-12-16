@@ -1,12 +1,10 @@
 # HammerDB
 
-[HammerDB](http://www.hammerdb.com) is a high performance database benchmarking application for Oracle Database, SQL Server, IBM Db2, MySQL/MariaDB, PostgreSQL and Redis with graphical, command line and web service interfaces.
-
-![hdblin](https://a.fsdn.com/con/app/proj/hammerdb/screenshots/hdblin.png/1)
+[HammerDB](http://www.hammerdb.com) is a high performance database benchmarking application implementing workloads derived from the TPC-C and TPC-H specifications for Oracle Database, SQL Server, IBM Db2, MySQL/MariaDB and PostgreSQL with graphical, command line and web service interfaces.
 
 ## Download
 
-There are native binary builds ready to run for 64-bit Linux and Windows that can be securely downloaded [from GitHub](https://github.com/TPC-Council/HammerDB/releases). For both Windows and Linux files are available as a self-extracting installer and tar.gz for Linux and zip for Windows. Review the [Checksum Verification](http://www.hammerdb.com/docs/ch01s03.html) and [Test Matrix](http://www.hammerdb.com/docs/ch01s02.html) for tested operating systems.
+There are native binary builds ready to run for 64-bit Linux and Windows that can be securely downloaded [from GitHub](https://github.com/TPC-Council/HammerDB/releases). For both Windows and Linux files are available as a self-extracting installer and tar.gz for Linux and zip for Windows.
 
 ## Code
 
