@@ -12,11 +12,11 @@ All source code is included with the binary downloads. Source code is identical 
 
 ## Build from Source
 
-The source code on this site does not require compilation however does require a compiled TCL interpreter engine, database libraries and additional packages located in the local bin and lib directories. To build a bespoke environment the recommended approach is to download one of the provided binaries and build the same packages located in bin and lib.
+HammerDB can be built from source by running the build scripts in the HammerDB/Build/Bawt-2.1.0 directory for Linux and Windows x64. This build will download, extract and compile all dependencies and requires a gcc development environment on Linux and Visual Studio on Windows. 
 
 ## Documentation
 
-Documentation is available on  the HammerDB website here [here](http://www.hammerdb.com/docs/index.html) in Docbook format.
+Documentation is available on the HammerDB website [here](http://www.hammerdb.com/docs/index.html) in Docbook format.
 
 ## Support
 
